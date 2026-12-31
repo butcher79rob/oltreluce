@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Oltreluce</title>
+<meta name="claude:search" content="Portale didattico in italiano sulla fisica della luce e sulla teoria dei colori, dagli 8 ai 16 anni. Dieci livelli con schede interattive a tre gradi di approfondimento, esempi quotidiani, esperimenti e domande, e un gioco di deduzione: prima un pennello tra vaschette di tempera, poi si sparano raggi in una griglia buia, si osserva da dove e di che colore escono e si ricostruisce lo schema nascosto di cristalli, specchi, filtri, lenti e prismi. C'è anche un laboratorio libero, un glossario e una pagina per i docenti. Grafica scura color melanzana con raggi rossi, verdi, blu e gialli.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Il gioco dei raggi nascosti: impara come si comportano la luce e i colori.">
+<link rel="stylesheet" href="caratteri.css">
+<link rel="stylesheet" href="portale.css">
+<link rel="stylesheet" href="gioco.css">
+</head>
+<body>
+<header class="cima">
+  <a class="marchio" href="#inizio"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M2 31L20 20" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M24 4L40 34H8Z" fill="#24132e" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M31 17L46 12" stroke="#ff4053" stroke-width="4" stroke-linecap="round"/><path d="M33 21L46 21" stroke="#2bdc7f" stroke-width="4" stroke-linecap="round"/><path d="M35 25L46 30" stroke="#4a86ff" stroke-width="4" stroke-linecap="round"/></svg>Oltreluce</a>
+  <nav aria-label="Sezioni"><a href="#livelli">Livelli</a><a href="#laboratorio">Laboratorio</a><a href="#glossario">Glossario</a><a href="#docenti">Docenti</a></nav>
+</header>
+<main>
+  <div id="casa">
+    <section class="eroe">
+      <div class="dire">
+        <h1>Trova ciò che la luce ha toccato</h1>
+        <p>Nel buio si nascondono cristalli, specchi e prismi. Spara un raggio, guarda da dove esce e di che colore: il resto lo scopri ragionando.</p>
+        <div class="azioni"><a class="btn forte" id="inizia" href="#livello-1">Comincia dal livello 1</a><a class="btn" href="#laboratorio">Prova il laboratorio</a></div>
+      </div>
+      <div class="palco"><div id="palco"></div>
+        <svg class="lumo" viewBox="0 0 150 170" role="img" aria-label="Lumo, la lampadina esploratrice"><ellipse cx="75" cy="162" rx="44" ry="7" fill="#150a1c"/><path d="M58 138l-9 20M92 138l9 20" stroke="#8a93b8" stroke-width="8" stroke-linecap="round"/><path d="M22 92Q2 88 8 66M128 92q22 6 20 -18" stroke="#ffd93b" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M75 8c36 0 58 26 58 56 0 24-14 34-22 48H39C31 98 17 88 17 64 17 34 39 8 75 8z" fill="#ffd93b"/><path d="M75 8c36 0 58 26 58 56 0 24-14 34-22 48H84c22-18 32-68-9-104z" fill="#f2a91f"/><path d="M34 52q5-20 24-27" stroke="#fff8d6" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M44 112h62v14q0 14-14 14H58q-14 0-14-14z" fill="#8a93b8"/><path d="M44 121h62" stroke="#5a638a" stroke-width="5"/><ellipse cx="56" cy="68" rx="9" ry="12" fill="#24132e"/><ellipse cx="94" cy="68" rx="9" ry="12" fill="#24132e"/><circle cx="59" cy="63" r="3.5" fill="#fff"/><circle cx="97" cy="63" r="3.5" fill="#fff"/><path d="M62 88q13 13 26 0" stroke="#24132e" stroke-width="6" stroke-linecap="round" fill="none"/></svg>
+      </div>
+    </section>
+    <section class="passi3" aria-label="Come funziona">
+      <div><h2>Scopri</h2><p>Schede con esempi di ogni giorno ed esperimenti. Scegli tu quanto approfondire, da solo o con un adulto.</p></div>
+      <div><h2>Spara o scava</h2><p>Ogni raggio è una domanda alla stanza buia. Ogni mattonella sollevata, una risposta sicura.</p></div>
+      <div><h2>Dimostra</h2><p>Ricostruisci lo schema. Se spiega tutte le misure, l'ipotesi regge: si ragiona così anche in laboratorio.</p></div>
+    </section>
+    <section class="livelli" id="livelli">
+      <h2>Dieci livelli, dal pennello all'arcobaleno</h2>
+      <div class="sopra"><p id="riepilogo"></p><div id="nuovo"></div></div>
+      <div id="mappa"><svg id="filo" aria-hidden="true"></svg><ol id="tappe"></ol></div>
+    </section>
+    <section class="scuola">
+      <div><h2>Pensato per la classe</h2><p>Funziona su LIM, computer, tablet e telefono. Non chiede account e non raccoglie dati. I colori sono sempre accompagnati da una sigla, così gioca anche chi non li distingue.</p></div>
+      <a class="btn" href="#docenti">Obiettivi e idee per i docenti</a>
+    </section>
+  </div>
+  <div id="vista" hidden></div>
+</main>
+<footer><p>Oltreluce, il gioco dei raggi nascosti. I progressi restano solo in questo browser.</p><p><a href="#livelli">Livelli</a> <a href="#laboratorio">Laboratorio</a> <a href="#glossario">Glossario</a> <a href="#docenti">Docenti</a></p></footer>
+<noscript>Per giocare serve JavaScript attivo nel browser.</noscript>
+<script src="config.js"></script>
+<script src="motore.js"></script>
+<script src="disegno.js"></script>
+<script src="memoria.js"></script>
+<script src="banco.js"></script>
+<script src="schede.js"></script>
+<script src="schede-1-4.js"></script>
+<script src="schede-5-7.js"></script>
+<script src="schede-8-10.js"></script>
+<script src="figure.js"></script>
+<script src="livello.js"></script>
+<script src="gioco.js"></script>
+<script src="viste.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
